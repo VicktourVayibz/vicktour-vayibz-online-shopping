@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicktour Vayibz Online Shopping | Fashion, Gym, Shoes &amp; Electricals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Promo Strip -->
+    <div class="top-bar">
+        🌹 Welcome to Vicktour Vayibz Online Shopping — Fast Delivery Across Nigeria! 🌿
+    </div>
+
+    <!-- Main Sticky Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <span class="brand-logo">VV</span>
+                <div class="brand-name">
+                    <h1>Vicktour Vayibz</h1>
+                    <span>Online Shopping</span>
+                </div>
+            </a>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search dresses, gym sets, shoes, power banks...">
+                <button type="button" id="searchBtn">Search</button>
+            </div>
+
+            <button type="button" class="cart-toggle-btn" id="openCartBtn">
+                🛒 Cart <span class="cart-badge" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-card">
+            <span class="hero-badge">New Arrivals • Female Fashion &amp; More</span>
+            <h2>Slay Every Occasion with Vicktour Vayibz</h2>
+            <p>Discover stunning female fashion wears, sleek gym sets, unisex footwear, and reliable everyday
+                electricals at unbeatable Naira (₦) prices.</p>
+            <a href="#shopSection" class="hero-btn">Shop Trending Collection</a>
+        </div>
+    </section>
+
+    <!-- Category Filter Bar -->
+    <section class="categories-wrapper" id="shopSection">
+        <div class="category-bar" id="categoryBar">
+            <button type="button" class="cat-pill active" data-category="All">All Products</button>
+            <button type="button" class="cat-pill" data-category="Female Fashion">👗 Female Fashion</button>
+            <button type="button" class="cat-pill" data-category="Gym Wears">🏋️ Gym Wears</button>
+            <button type="button" class="cat-pill" data-category="Shoes">👟 Shoes (Unisex, Male &amp; Female)</button>
+            <button type="button" class="cat-pill" data-category="Electricals">🔋 Electricals &amp; Gadgets</button>
+        </div>
+    </section>
+
+    <!-- Product Catalog Grid -->
+    <main class="shop-container">
+        <div class="shop-header">
+            <h3 id="activeCategoryTitle">Featured Collections</h3>
+            <span id="productCountLabel">Loading items...</span>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+    </main>
+
+    <!-- Slide-Out Shopping Cart Drawer -->
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3>Your Shopping Cart</h3>
+            <button type="button" class="close-drawer-btn" id="closeCartBtn">&times;</button>
+        </div>
+
+        <div class="cart-items-list" id="cartItemsList">
+            <p class="empty-cart-msg">Your cart is empty. Add items to get started!</p>
+        </div>
+
+        <div class="cart-drawer-footer">
+            <input type="text" id="customerName" class="checkout-input" placeholder="Your Full Name (e.g. Zainab)">
+            <input type="text" id="customerAddress" class="checkout-input"
+                placeholder="Delivery Address &amp; State (e.g. Ikeja, Lagos)">
+            <div class="cart-summary">
+                <span>Total Amount:</span>
+                <span id="cartTotalAmount">₦0</span>
+            </div>
+            <button type="button" class="whatsapp-checkout-btn" id="whatsappOrderBtn">
+                📲 Order Cart via WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div>
+                <h4>Vicktour Vayibz Online Shopping</h4>
+                <p>Your go-to Nigerian store for gorgeous female outfits, fitness wear, stylish shoes, and handy
+                    electronics.</p>
+            </div>
+            <div>
+                <h4>Categories</h4>
+                <ul>
+                    <li>Female Beautiful Fashion Wears</li>
+                    <li>Gym &amp; Activewear</li>
+                    <li>Unisex, Male &amp; Female Shoes</li>
+                    <li>Hand Fans, Power Banks &amp; Gadgets</li>
+                </ul>
+            </div>
+            <div>
+                <h4>Direct Contact</h4>
+                <p>WhatsApp Orders: <strong>08062228736</strong></p>
+                <p>Fast Nationwide Delivery Across Nigeria</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Vicktour Vayibz Online Shopping. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
